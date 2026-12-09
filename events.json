@@ -1,15 +1,5 @@
 [
   {
-    "title": "Evening Student Admissions Panel",
-    "link": "https://www.law.cuny.edu/event/evening-student-admissions-panel/",
-    "college": "CUNY School of Law",
-    "date": "2026-12-08",
-    "time": "06:00 PM - 07:15 PM",
-    "tags": [
-      "Panel Discussion"
-    ]
-  },
-  {
     "title": "Admissions - Faculty Fireside Chat",
     "link": "https://www.law.cuny.edu/event/admissions-faculty-fireside-chat/",
     "college": "CUNY School of Law",
@@ -52,16 +42,6 @@
     "tags": [
       "Alumni",
       "Networking Event"
-    ]
-  },
-  {
-    "title": "Mohammed R. Mhawish Reflects on a Year in Exile",
-    "link": "https://www.journalism.cuny.edu/events/mohammed-mhawish-reflects-on-a-year-in-exile/",
-    "college": "Craig Newmark Graduate School of Journalism",
-    "date": "2026-12-08",
-    "time": "05:30 PM - 07:00 PM",
-    "tags": [
-      "Journalism Protection Initiative"
     ]
   },
   {
@@ -161,14 +141,6 @@
     ]
   },
   {
-    "title": "Let's Talk Tuesday",
-    "link": "https://www.kbcc.cuny.edu/calendar.html#event-details/551206f5-66f7-42a0-9aad-9f3716f80be7",
-    "college": "Kingsborough Community College",
-    "date": "2026-12-08",
-    "time": "07:00 PM - 08:00 PM",
-    "tags": []
-  },
-  {
     "title": "Benefits Day",
     "link": "https://www.kbcc.cuny.edu/calendar.html#event-details/6fd5c245-cd16-4633-ba9a-c21177517ee1",
     "college": "Kingsborough Community College",
@@ -182,30 +154,6 @@
     "college": "Kingsborough Community College",
     "date": "2026-12-09",
     "time": "04:00 PM - 08:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Transfer Out 101- An Overview on the Transfer Process",
-    "link": "https://www.kbcc.cuny.edu/calendar.html#event-details/52044a65-f677-4edd-9faa-44bef08d3916",
-    "college": "Kingsborough Community College",
-    "date": "2026-12-08",
-    "time": "03:00 PM - 03:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Transferring to SUNY Essentials (Discover SUNY)",
-    "link": "https://www.kbcc.cuny.edu/calendar.html#event-details/5bf8bc9c-4db4-4070-a938-0bb276ecadff",
-    "college": "Kingsborough Community College",
-    "date": "2026-12-08",
-    "time": "10:30 PM - 10:30 PM",
-    "tags": []
-  },
-  {
-    "title": "Transfer Tuesday (SUNY Old Westbury - Virtual Session Info Session)",
-    "link": "https://www.kbcc.cuny.edu/calendar.html#event-details/24dd2554-6fa5-44bf-bafe-13c46b46c172",
-    "college": "Kingsborough Community College",
-    "date": "2026-12-08",
-    "time": "07:00 PM - 07:00 PM",
     "tags": []
   },
   {
@@ -223,26 +171,6 @@
     "date": "2026-12-09",
     "time": "03:00 PM - 06:00 PM",
     "tags": []
-  },
-  {
-    "title": "ARC's Let's Talk Tuesday",
-    "link": "https://www.kbcc.cuny.edu/calendar.html#event-details/588496e2-5d72-46fe-850f-78633e8aba68",
-    "college": "Kingsborough Community College",
-    "date": "2026-12-08",
-    "time": "07:00 PM - 08:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Fall 1 2026 Study-a-Thon",
-    "link": "https://cg.guttman.cuny.edu/rsvp?id=377653",
-    "college": "Guttman Community College",
-    "date": "2026-12-08",
-    "time": "02:00 PM - 01:00 AM",
-    "tags": [
-      "ASC",
-      "Academic",
-      "Tutoring"
-    ]
   },
   {
     "title": "Fall 1 2026 Study-a-Thon",
@@ -405,40 +333,6 @@
       "Conference",
       "Food - Light Refreshments",
       "Student Life"
-    ]
-  },
-  {
-    "title": "Dance Classes with Calpulli",
-    "link": "https://www.hunter.cuny.edu/event/dance-classes-with-calpulli/2026-12-08/",
-    "college": "Hunter College",
-    "date": "2026-12-08",
-    "time": "03:30 PM - 05:50 PM",
-    "tags": [
-      "Performing Arts & Film",
-      "Student Events"
-    ]
-  },
-  {
-    "title": "Graduate Nursing Information Session",
-    "link": "https://www.hunter.cuny.edu/event/graduate-nursing-information-session-7/",
-    "college": "Hunter College",
-    "date": "2026-12-08",
-    "time": "04:00 PM - 06:00 PM",
-    "tags": [
-      "Open Houses"
-    ]
-  },
-  {
-    "title": "Donuts with the Dean",
-    "link": "https://www.hunter.cuny.edu/event/donuts-with-the-dean-2/",
-    "college": "Hunter College",
-    "date": "2026-12-09",
-    "time": "10:00 AM - 10:30 AM",
-    "tags": [
-      "Conferences & Workshops",
-      "Hunter@Home",
-      "Special Events",
-      "Student Events"
     ]
   },
   {
@@ -655,6 +549,39 @@
     ]
   },
   {
+    "title": "2027 Tampa Alumni and Friends Social",
+    "link": "https://www.hunter.cuny.edu/event/2027-tampa-alumni-and-friends-social/",
+    "college": "Hunter College",
+    "date": "2027-01-26",
+    "time": "06:00 PM - 08:00 PM",
+    "tags": [
+      "Alumni Events",
+      "Alumni Regional Events"
+    ]
+  },
+  {
+    "title": "2027 Orlando Alumni and Friends Social",
+    "link": "https://www.hunter.cuny.edu/event/2027-orlando-alumni-and-friends-social/",
+    "college": "Hunter College",
+    "date": "2027-01-27",
+    "time": "06:00 PM - 08:00 PM",
+    "tags": [
+      "Alumni Events",
+      "Alumni Regional Events"
+    ]
+  },
+  {
+    "title": "2027 Miami Alumni and Friends Social",
+    "link": "https://www.hunter.cuny.edu/event/2027-miami-alumni-and-friends-social/",
+    "college": "Hunter College",
+    "date": "2027-01-27",
+    "time": "06:00 PM - 08:00 PM",
+    "tags": [
+      "Alumni Events",
+      "Alumni Regional Events"
+    ]
+  },
+  {
     "title": "MS-IPND Graduate Nutrition Program Information Sessions",
     "link": "https://www.hunter.cuny.edu/event/ms-ipnd-graduate-nutrition-program-information-sessions-8/2027-02-03/",
     "college": "Hunter College",
@@ -676,48 +603,10 @@
   },
   {
     "title": "De-Stress Fest: Chill with Chair Massage",
-    "link": "https://www.bmcc.cuny.edu/event/de-stress-fest-chill-with-chair-massage/2026-12-08/",
+    "link": "https://www.bmcc.cuny.edu/event/de-stress-fest-chill-with-chair-massage/2026-12-09/",
     "college": "Borough of Manhattan Community College",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "time": "11:00 AM - 05:00 PM",
-    "tags": [
-      "Counseling Center",
-      "De-Stress Fest",
-      "Featured",
-      "Student Affairs"
-    ]
-  },
-  {
-    "title": "Life Dance / Biodanza",
-    "link": "https://www.bmcc.cuny.edu/event/life-dance-biodanza-3/",
-    "college": "Borough of Manhattan Community College",
-    "date": "2026-12-08",
-    "time": "04:00 PM - 06:00 PM",
-    "tags": [
-      "Center for Belonging and Inclusion",
-      "CUNY in The Heights",
-      "De-Stress Fest",
-      "Featured",
-      "Student Affairs"
-    ]
-  },
-  {
-    "title": "Take a Tour of CUNY BMCC",
-    "link": "https://www.bmcc.cuny.edu/event/take-a-tour-of-cuny-bmcc-5/",
-    "college": "Borough of Manhattan Community College",
-    "date": "2026-12-09",
-    "time": "11:30 AM - 12:15 PM",
-    "tags": [
-      "Admissions",
-      "Featured"
-    ]
-  },
-  {
-    "title": "De-Stress Fest: Paint and Unwind",
-    "link": "https://www.bmcc.cuny.edu/event/paint-and-unwind/",
-    "college": "Borough of Manhattan Community College",
-    "date": "2026-12-09",
-    "time": "12:00 PM - 01:30 PM",
     "tags": [
       "Counseling Center",
       "De-Stress Fest",
@@ -938,14 +827,6 @@
     ]
   },
   {
-    "title": "VPDC",
-    "link": "https://www.bcc.cuny.edu/event/vpdc-4/",
-    "college": "Bronx Community College",
-    "date": "2026-12-09",
-    "time": "10:00 AM - 12:00 PM",
-    "tags": []
-  },
-  {
     "title": "Academic Standing",
     "link": "https://www.bcc.cuny.edu/event/academic-standing-6/",
     "college": "Bronx Community College",
@@ -1051,90 +932,50 @@
     ]
   },
   {
-    "title": "CUNY Dance Initiative: 2027-28 Application",
-    "link": "https://events.cuny.edu/cec/cuny-dance-initiative-2027-28-application/",
-    "college": "The University",
-    "date": "2026-12-08",
-    "time": "",
-    "tags": [
-      "CUNY Dance Initiative"
-    ]
-  },
-  {
-    "title": "Gaymers Against Violence",
-    "link": "https://events.cuny.edu/cec/gaymers-against-violence-8/",
-    "college": "The City College of New York",
-    "date": "2026-12-08",
-    "time": "12:00 PM - 2:00 PM",
-    "tags": [
-      "LGBTQI+"
-    ]
-  },
-  {
-    "title": "Library & Archives Lunch Hour: New Books in Puerto Rican Studies",
-    "link": "https://events.cuny.edu/cec/library-archives-lunch-hour-new-books-in-puerto-rican-studies/",
-    "college": "Hunter College",
-    "date": "2026-12-08",
-    "time": "12:00 PM - 12:45 PM",
-    "tags": []
-  },
-  {
-    "title": "BHWC Presents Puppies and Pizza",
-    "link": "https://events.cuny.edu/cec/bhwc-presents-puppies-and-pizza/",
+    "title": "Stress Less During Finals: Mindful Meditation",
+    "link": "https://events.cuny.edu/cec/stress-less-during-finals-mindful-meditation/",
     "college": "College of Staten Island",
-    "date": "2026-12-08",
-    "time": "12:30 PM - 1:00 PM",
+    "date": "2026-12-09",
+    "time": "2:30 PM - 3:30 PM",
     "tags": [
-      "Accessibility",
-      "Bertha Harris Womens Center",
-      "Division of Humanities and Social Sciences",
-      "Health and Wellness Services",
-      "LGBTQ+",
-      "Womens Studies"
-    ]
-  },
-  {
-    "title": "Sweet Sips & Snowdrifts",
-    "link": "https://events.cuny.edu/cec/sweet-sips-snowdrifts/",
-    "college": "College of Staten Island",
-    "date": "2026-12-08",
-    "time": "1:00 PM - 4:00 PM",
-    "tags": [
+      "ASAP",
       "Health and Wellness Services"
     ]
   },
   {
-    "title": "Mitochondrial haplotype and the two ages of the breast",
-    "link": "https://events.cuny.edu/cec/mitochondrial-haplotype-and-the-two-ages-of-the-breast/",
+    "title": "Clinical Mental Health Counseling Infosession 3",
+    "link": "https://events.cuny.edu/cec/clinical-mental-health-counseling-infosession-3-2/",
     "college": "College of Staten Island",
-    "date": "2026-12-08",
-    "time": "2:30 PM - 3:30 PM",
+    "date": "2026-12-09",
+    "time": "6:00 PM - 7:00 PM",
     "tags": [
-      "Adult Learners",
-      "Bertha Harris Womens Center",
-      "Biology",
-      "CSTEP",
-      "Center for Teaching and Learning",
-      "Chemistry",
-      "Division of Humanities and Social Sciences",
-      "Division of Science and Technology",
-      "Health and Wellness Services",
-      "Macaulay Honors College",
-      "Nursing",
-      "Physical Therapy",
-      "Psychology",
-      "School of Health Sciences",
-      "Student Life",
-      "Verrazzano School",
-      "Womens Studies"
+      "Psychology"
     ]
   },
   {
-    "title": "The CSI Chorus",
-    "link": "https://events.cuny.edu/cec/the-csi-chorus-5/",
+    "title": "Person Place Thing: Sam Schwartz in Conversation with Randy Cohen",
+    "link": "https://events.cuny.edu/cec/person-place-thing-sam-schwartz-in-conversation-with-randy-cohen/",
+    "college": "Hunter College",
+    "date": "2026-12-09",
+    "time": "6:00 PM",
+    "tags": []
+  },
+  {
+    "title": "The Five Demands: Film and Talk",
+    "link": "https://events.cuny.edu/cec/the-five-demands-film-and-talk/",
+    "college": "The City College of New York",
+    "date": "2026-12-09",
+    "time": "6:00 PM - 8:30 PM",
+    "tags": [
+      "Film and Talk"
+    ]
+  },
+  {
+    "title": "The CSI Jazz Ensemble, Darrell Smith, Director",
+    "link": "https://events.cuny.edu/cec/the-csi-jazz-ensemble-darrell-smith-director/",
     "college": "College of Staten Island",
-    "date": "2026-12-08",
-    "time": "3:00 PM - 4:00 PM",
+    "date": "2026-12-09",
+    "time": "7:00 PM - 8:30 PM",
     "tags": [
       "Division of Humanities and Social Sciences",
       "Music",
@@ -1142,34 +983,28 @@
     ]
   },
   {
-    "title": "Hope Home Care Information Session – CSI Nursing Students",
-    "link": "https://events.cuny.edu/cec/hope-home-care-information-session-csi-nursing-students/",
-    "college": "College of Staten Island",
-    "date": "2026-12-08",
-    "time": "3:00 PM - 4:00 PM",
-    "tags": [
-      "Career Center"
-    ]
-  },
-  {
-    "title": "Fayez Sayegh and the philosophical critique of Zionism: a talk by Prof. Chad Kidd",
-    "link": "https://events.cuny.edu/cec/fayez-sayegh-and-the-philosophical-critique-of-zionism-a-talk-by-prof-chad-kidd/",
-    "college": "The City College of New York",
-    "date": "2026-12-08",
-    "time": "5:00 PM - 6:30 PM",
-    "tags": [
-      "Chad Kidd"
-    ]
-  },
-  {
-    "title": "Graduate Admissions Information Session",
-    "link": "https://events.cuny.edu/cec/graduate-admissions-information-session-2/",
-    "college": "Brooklyn College",
-    "date": "2026-12-08",
+    "title": "Organizational Leadership M.S. Information Session",
+    "link": "https://lehman.edu/events/2026/Organizational-Leadership-MS-Information-Session--1.php",
+    "college": "Lehman College",
+    "date": "2026-12-09",
     "time": "6:00 PM - 7:00 PM",
-    "tags": [
-      "Graduate Information Sessions"
-    ]
+    "tags": []
+  },
+  {
+    "title": "Take a Tour of CUNY BMCC",
+    "link": "https://www.bmcc.cuny.edu/event/?p=686874",
+    "college": "Borough of Manhattan Community College",
+    "date": "2026-12-09",
+    "time": "11:30 AM - 12:15 PM",
+    "tags": []
+  },
+  {
+    "title": "De-Stress Fest: Paint and Unwind",
+    "link": "https://www.bmcc.cuny.edu/event/?p=688155",
+    "college": "Borough of Manhattan Community College",
+    "date": "2026-12-09",
+    "time": "12:00 PM - 01:30 PM",
+    "tags": []
   },
   {
     "title": "Learning Commons Workshops",
@@ -1201,38 +1036,6 @@
     "college": "Queens College",
     "date": "2026-12-14",
     "time": "12:15PM",
-    "tags": []
-  },
-  {
-    "title": "Feminism in Judasim",
-    "link": "https://baruch.event.cuny.edu/events/KL2kLnb5r5TCH617QFeO/Intoz9SCIhvbSi6DTuMi",
-    "college": "Baruch College",
-    "date": "2026-12-08",
-    "time": "12:00PM",
-    "tags": []
-  },
-  {
-    "title": "Freewriting Against Stress",
-    "link": "https://baruch.event.cuny.edu/events/SHCKq166pzNgR3f33MPZ/Fu70llOpX4ReX7EaCqNw",
-    "college": "Baruch College",
-    "date": "2026-12-08",
-    "time": "12:30PM",
-    "tags": []
-  },
-  {
-    "title": "Book Club Series",
-    "link": "https://baruch.event.cuny.edu/events/fDvKUmiQnc6AfVfqETEt/cp2wLwF5dy66FrY6Y5JS",
-    "college": "Baruch College",
-    "date": "2026-12-08",
-    "time": "12:30PM",
-    "tags": []
-  },
-  {
-    "title": "Indexing: Introduction to Financial and Economic Indices @ Remote Via Zoom",
-    "link": "https://baruch.event.cuny.edu/events/UllpTNjxjq6BoD6CoGdR/bAy02gBLuGboF5rfjzcZ",
-    "college": "Baruch College",
-    "date": "2026-12-08",
-    "time": "12:45PM",
     "tags": []
   },
   {
@@ -1308,59 +1111,11 @@
     "tags": []
   },
   {
-    "title": "Marine Tabling",
-    "link": "https://citytech.event.cuny.edu/events/kpO9DFi98vh6Tp1FVyF4/oG6XFuyTXisOm8YN0EKW14",
-    "college": "New York City College of Technology (City Tech)",
-    "date": "2026-12-08",
-    "time": "11:00AM",
-    "tags": []
-  },
-  {
-    "title": "SGA Brewed By The Board",
-    "link": "https://citytech.event.cuny.edu/events/qTC61ptJixZ5IaKLglDU/TwmmsvCOpFFvUv8NLw8W",
-    "college": "New York City College of Technology (City Tech)",
-    "date": "2026-12-08",
-    "time": "12:00PM",
-    "tags": []
-  },
-  {
-    "title": "Vision Care Student Holiday Party",
-    "link": "https://citytech.event.cuny.edu/events/SJsL5IeL6RDgM2D41gWs/mcyVJaTNeHZMC14hzPUh",
-    "college": "New York City College of Technology (City Tech)",
-    "date": "2026-12-08",
-    "time": "12:00PM",
-    "tags": []
-  },
-  {
-    "title": "How To Get Involved Session",
-    "link": "https://citytech.event.cuny.edu/events/tJtavwlQhMWTXqFNA2yc/CglChDlg6EC81LlAfPNT",
-    "college": "New York City College of Technology (City Tech)",
-    "date": "2026-12-08",
-    "time": "12:30PM",
-    "tags": []
-  },
-  {
-    "title": "Peer Navigator Tabling",
-    "link": "https://citytech.event.cuny.edu/events/K051oBFQ2h3j7Po52UP1/pD63JkQAHwwhIesldy0B",
-    "college": "New York City College of Technology (City Tech)",
-    "date": "2026-12-08",
-    "time": "3:00PM",
-    "tags": []
-  },
-  {
-    "title": "Bindlestiff Openstage Variety Show Box office lobby request",
-    "link": "https://citytech.event.cuny.edu/events/LFtqU5jlFfRKSIrplzQ6/IpSq59RJpjkPOWHjmUlF",
-    "college": "New York City College of Technology (City Tech)",
-    "date": "2026-12-08",
-    "time": "6:00PM",
-    "tags": []
-  },
-  {
-    "title": "Adult Learning Center High School Equivalency Class",
-    "link": "https://citytech.event.cuny.edu/events/WLKCv1H60LfQMXwvwVbm/khJOOksgZT37KmJWo3sp34",
-    "college": "New York City College of Technology (City Tech)",
-    "date": "2026-12-08",
-    "time": "6:00PM",
+    "title": "Academic Calendar - Fall Regular Session: Final Examinations",
+    "link": "https://baruch.event.cuny.edu/events/mjUz43emtGp7Yjx1zvNF/M01DIhigRpTftxvQQdPB",
+    "college": "Baruch College",
+    "date": "2026-12-16",
+    "time": "",
     "tags": []
   },
   {
@@ -1444,19 +1199,51 @@
     "tags": []
   },
   {
-    "title": "LLAC Student Conference",
-    "link": "https://hostos.event.cuny.edu/events/mWqLNQViDzqs8lJWP3PJ/QH5rWShd0Gb07FtRWW7t",
-    "college": "Hostos Community College",
-    "date": "2026-12-08",
-    "time": "10:00AM",
+    "title": "ASAP/ACE De-Stress Fest Fall 2026",
+    "link": "https://citytech.event.cuny.edu/events/SU9jVAyiYTKPllCSwcUx/Or3LXvNXRKW1V5kQcWux",
+    "college": "New York City College of Technology (City Tech)",
+    "date": "2026-12-10",
+    "time": "12:00PM",
     "tags": []
   },
   {
-    "title": "2nd Annual Holigay Party",
-    "link": "https://hostos.event.cuny.edu/events/GhFgAopByJwNYbOlxaZV/RJN6P6GX0znk9ufORZzq",
-    "college": "Hostos Community College",
-    "date": "2026-12-08",
-    "time": "11:00AM",
+    "title": "Math Department 2026 Holiday Pot luck",
+    "link": "https://citytech.event.cuny.edu/events/DIOeO87aBJjRxFYylwit/P2xf3FmaMaIIdeN051lZ",
+    "college": "New York City College of Technology (City Tech)",
+    "date": "2026-12-10",
+    "time": "12:00PM",
+    "tags": []
+  },
+  {
+    "title": "ASAP/ACE Math Tutoring (Thursdays)",
+    "link": "https://citytech.event.cuny.edu/events/MhSanjZMjJ504TKWTNVb/T7fe54rfciX5NdTDgCpD12",
+    "college": "New York City College of Technology (City Tech)",
+    "date": "2026-12-10",
+    "time": "12:00PM",
+    "tags": []
+  },
+  {
+    "title": "CSTEP End of Year Celebration",
+    "link": "https://citytech.event.cuny.edu/events/cKg5ritCcjkPCYiqdXaQ/JgSHmJXAfeuRDs0THdNq",
+    "college": "New York City College of Technology (City Tech)",
+    "date": "2026-12-10",
+    "time": "12:30PM",
+    "tags": []
+  },
+  {
+    "title": "Holiday Spin the Wheel Giveaway",
+    "link": "https://citytech.event.cuny.edu/events/jp8nQbrqJOr5HUMmQHo2/sDoEbbvczomfaltr5IIG",
+    "college": "New York City College of Technology (City Tech)",
+    "date": "2026-12-10",
+    "time": "12:30PM",
+    "tags": []
+  },
+  {
+    "title": "MSA - Charity Bake Sale",
+    "link": "https://citytech.event.cuny.edu/events/HoceQKVe18V3zSJkbcue/yHGWkEzHkIHwgvPGqtwt",
+    "college": "New York City College of Technology (City Tech)",
+    "date": "2026-12-10",
+    "time": "12:30PM",
     "tags": []
   },
   {
@@ -1516,6 +1303,14 @@
     "tags": []
   },
   {
+    "title": "annual winter festival",
+    "link": "https://hostos.event.cuny.edu/events/BRYqKE06cqDdxYqbL6wU/NX77Gszwf1j0ULLuBWso",
+    "college": "Hostos Community College",
+    "date": "2026-12-16",
+    "time": "",
+    "tags": []
+  },
+  {
     "title": "Designing for All: Digital Accessibility in Practice – Ask Me Anything Session",
     "link": "https://sph.cuny.edu/event/designing-for-all-digital-accessibility-in-practice-ask-me-anything-session/",
     "college": "CUNY School of Public Health",
@@ -1545,22 +1340,6 @@
     "college": "CUNY School of Public Health",
     "date": "2027-02-03",
     "time": "3:00PM",
-    "tags": []
-  },
-  {
-    "title": "World AIDS Day Commemoration",
-    "link": "https://www.lehman.edu/events/2026/World-AIDS-Day-Commemoration.php",
-    "college": "Lehman College",
-    "date": "2026-12-08",
-    "time": "12:00 PM- 1:00 PM",
-    "tags": []
-  },
-  {
-    "title": "BA-Social Work Information Sessions",
-    "link": "https://www.lehman.edu/events/2026/BA-Social-Work-Information-Sessions-5.php",
-    "college": "Lehman College",
-    "date": "2026-12-08",
-    "time": "6:00 PM- 7:15 PM",
     "tags": []
   },
   {
@@ -1628,6 +1407,22 @@
     "tags": []
   },
   {
+    "title": "Blood Wedding Auditions",
+    "link": "https://www.lehman.edu/events/2026/Blood-Wedding-Auditions--1.php",
+    "college": "Lehman College",
+    "date": "2026-12-11",
+    "time": "2:00 PM- 5:00 PM",
+    "tags": []
+  },
+  {
+    "title": "Spring Dance Concert Auditions",
+    "link": "https://www.lehman.edu/events/2026/Spring-Dance-Concert-Auditions--1.php",
+    "college": "Lehman College",
+    "date": "2026-12-11",
+    "time": "5:00 PM- 7:00 PM",
+    "tags": []
+  },
+  {
     "title": "January Academy for the Whole Student",
     "link": "https://macaulay.cuny.edu/calendar-of-events/january-academy-for-the-whole-student-3/",
     "college": "Macaulay Honors College",
@@ -1673,166 +1468,6 @@
     "college": "Macaulay Honors College",
     "date": "2027-05-07",
     "time": "6:00PM",
-    "tags": []
-  },
-  {
-    "title": "Fall Senior Portrait Week",
-    "link": "https://www.york.cuny.edu/events/fall-senior-portrait-week",
-    "college": "York College",
-    "date": "2026-12-08",
-    "time": "3:00 PM - 8:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Personal Statement Workshop",
-    "link": "https://www.york.cuny.edu/events/personal-statement-workshop",
-    "college": "York College",
-    "date": "2026-12-08",
-    "time": "5:00 PM - 7:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Safe Palette: Art Therapy Workshop",
-    "link": "https://www.york.cuny.edu/womens-center/calendar-of-events/safe-palette-art-therapy",
-    "college": "York College",
-    "date": "2026-12-08",
-    "time": "5:00 PM - 7:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Engineering in the AI Era: Judging What AI Builds",
-    "link": "https://www.york.cuny.edu/events/engineering-in-the-ai-era-judging-what-ai-builds",
-    "college": "York College",
-    "date": "2026-12-08",
-    "time": "8:00 PM - 9:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Men's and Women’s Swimming vs. Baruch College",
-    "link": "https://www.york.cuny.edu/events/2026/mw-swimming-vs-baruch-12082026",
-    "college": "York College",
-    "date": "2026-12-08",
-    "time": "11:00 PM - 1:00 AM",
-    "tags": []
-  },
-  {
-    "title": "V-READY Dec 9",
-    "link": "https://www.york.cuny.edu/enrollment-retention-management/events/v-ready-dec9-1",
-    "college": "York College",
-    "date": "2026-12-09",
-    "time": "2:30 PM - 9:00 PM",
-    "tags": []
-  },
-  {
-    "title": "It's Fitness Time in the Fitness Center",
-    "link": "https://www.york.cuny.edu/events/2026/fitness-center-12-fall-2026",
-    "college": "York College",
-    "date": "2026-12-09",
-    "time": "4:00 PM - 6:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Open Swimming",
-    "link": "https://www.york.cuny.edu/events/2026/open-swimming-fall-2026",
-    "college": "York College",
-    "date": "2026-12-09",
-    "time": "4:00 PM - 6:00 PM",
-    "tags": []
-  },
-  {
-    "title": "FAFSA and TAP Filing Sessions",
-    "link": "https://www.york.cuny.edu/enrollment-retention-management/fafsa-and-tap-filing-workshops",
-    "college": "York College",
-    "date": "2026-12-09",
-    "time": "5:00 PM - 7:00 PM",
-    "tags": []
-  },
-  {
-    "title": "It's Fitness Time in the Fitness Center - Evening",
-    "link": "https://www.york.cuny.edu/events/2026/fitness-center-evening-fall-2026",
-    "college": "York College",
-    "date": "2026-12-09",
-    "time": "8:00 PM - 10:00 PM",
-    "tags": []
-  },
-  {
-    "title": "ACC and FINC Info Session (Fa' 26)",
-    "link": "https://www.york.cuny.edu/business-and-information-systems/list-of-upcoming-events/fall-2026-acc-finc-information-session",
-    "college": "York College",
-    "date": "2026-12-10",
-    "time": "4:00 PM - 6:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Know Your Rights Workshop",
-    "link": "https://www.york.cuny.edu/womens-center/know-your-rights-workshop",
-    "college": "York College",
-    "date": "2026-12-10",
-    "time": "5:00 PM - 7:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Workshop: How to Land It",
-    "link": "https://www.york.cuny.edu/mathematics-computer-science/ucrc/how-to-land-it",
-    "college": "York College",
-    "date": "2026-12-10",
-    "time": "5:15 PM - 6:15 PM",
-    "tags": []
-  },
-  {
-    "title": "Deep Dish With The Dean",
-    "link": "https://www.york.cuny.edu/events/deep-dish-with-the-dean-3",
-    "college": "York College",
-    "date": "2026-12-10",
-    "time": "9:00 PM - 11:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Exercise Science Information Session",
-    "link": "https://www.york.cuny.edu/events/exercise-science-information-session-1",
-    "college": "York College",
-    "date": "2026-12-11",
-    "time": "8:00 PM - 9:00 PM",
-    "tags": []
-  },
-  {
-    "title": "BUS ADMIN Info Session (Dec 2026 Fri)",
-    "link": "https://www.york.cuny.edu/business-and-information-systems/list-of-upcoming-events/dec-2026-bus-admin-info-session",
-    "college": "York College",
-    "date": "2026-12-11",
-    "time": "9:00 PM - 11:00 PM",
-    "tags": []
-  },
-  {
-    "title": "BUS ADMIN Info Session (Fa' 26 Mon)",
-    "link": "https://www.york.cuny.edu/business-and-information-systems/list-of-upcoming-events/fall-2026-monday-bus-admin-info-session",
-    "college": "York College",
-    "date": "2026-12-14",
-    "time": "5:00 PM - 7:00 PM",
-    "tags": []
-  },
-  {
-    "title": "It's Fitness Time in the Fitness Center - Monday Evening",
-    "link": "https://www.york.cuny.edu/events/2026/fitness-center-monday-evening-fall-2026",
-    "college": "York College",
-    "date": "2026-12-14",
-    "time": "8:30 PM - 10:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Scholarships 101",
-    "link": "https://www.york.cuny.edu/enrollment-retention-management/scholarships-101",
-    "college": "York College",
-    "date": "2026-12-14",
-    "time": "9:00 PM - 10:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Aviation Information Session (Fa' 26 Wed)",
-    "link": "https://www.york.cuny.edu/business-and-information-systems/list-of-upcoming-events/fa-26-wed-aviation-information-session",
-    "college": "York College",
-    "date": "2026-12-30",
-    "time": "5:00 PM - 9:00 PM",
     "tags": []
   }
 ]
