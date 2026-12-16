@@ -34,6 +34,72 @@
     ]
   },
   {
+    "title": "Newmark Film Festival Short Docs 2026",
+    "link": "https://www.journalism.cuny.edu/events/newmark-film-festival-short-docs-2026/",
+    "college": "Craig Newmark Graduate School of Journalism",
+    "date": "2026-12-19",
+    "time": "10:00 AM - 05:00 PM",
+    "tags": []
+  },
+  {
+    "title": "Virtual Information Session",
+    "link": "https://www.journalism.cuny.edu/events/virtual-information-session-3/",
+    "college": "Craig Newmark Graduate School of Journalism",
+    "date": "2027-01-14",
+    "time": "01:00 PM - 01:00 PM",
+    "tags": [
+      "Future Students"
+    ]
+  },
+  {
+    "title": "Second Semester Orientation Session",
+    "link": "https://www.journalism.cuny.edu/events/second-semester-orientation-session/",
+    "college": "Craig Newmark Graduate School of Journalism",
+    "date": "2027-01-25",
+    "time": "12:30 PM - 02:00 PM",
+    "tags": [
+      "Current Students"
+    ]
+  },
+  {
+    "title": "Tips for Applying",
+    "link": "https://www.journalism.cuny.edu/events/tips-for-applying-2/",
+    "college": "Craig Newmark Graduate School of Journalism",
+    "date": "2027-01-26",
+    "time": "06:00 PM - 06:00 PM",
+    "tags": [
+      "Future Students"
+    ]
+  },
+  {
+    "title": "Master Class with Senior Fellow Ken Auletta",
+    "link": "https://www.journalism.cuny.edu/events/master-class-with-senior-fellow-ken-auletta/",
+    "college": "Craig Newmark Graduate School of Journalism",
+    "date": "2027-02-09",
+    "time": "11:30 AM - 12:30 PM",
+    "tags": []
+  },
+  {
+    "title": "Tips for Applying",
+    "link": "https://www.journalism.cuny.edu/events/tips-for-applying-3/",
+    "college": "Craig Newmark Graduate School of Journalism",
+    "date": "2027-02-09",
+    "time": "06:00 PM - 06:00 PM",
+    "tags": [
+      "Future Students"
+    ]
+  },
+  {
+    "title": "On-Campus Information Session",
+    "link": "https://www.journalism.cuny.edu/events/on-campus-information-session-3/",
+    "college": "Craig Newmark Graduate School of Journalism",
+    "date": "2027-02-11",
+    "time": "06:00 PM - 06:00 PM",
+    "tags": [
+      "Future Students"
+    ]
+  },
+  {
     "title": "Fall 1 2026 Study-a-Thon",
     "link": "https://cg.guttman.cuny.edu/rsvp?id=377659",
     "college": "Guttman Community College",
@@ -134,17 +200,6 @@
       "Conference",
       "Food - Light Refreshments",
       "Student Life"
-    ]
-  },
-  {
-    "title": "Singing with the Dean",
-    "link": "https://www.hunter.cuny.edu/event/dancing-singing-with-the-dean-20/",
-    "college": "Hunter College",
-    "date": "2026-12-16",
-    "time": "02:30 PM - 03:30 PM",
-    "tags": [
-      "Special Events",
-      "Student Events"
     ]
   },
   {
@@ -365,30 +420,6 @@
     ]
   },
   {
-    "title": "Take a Tour of CUNY BMCC",
-    "link": "https://www.bmcc.cuny.edu/event/take-a-tour-of-cuny-bmcc-7/",
-    "college": "Borough of Manhattan Community College",
-    "date": "2026-12-16",
-    "time": "11:00 AM - 12:15 PM",
-    "tags": [
-      "Admissions",
-      "Featured"
-    ]
-  },
-  {
-    "title": "Storytelling Live Performance at Perelman Performing Arts Center",
-    "link": "https://www.bmcc.cuny.edu/event/storytelling-live-performance-at-perelman-performing-arts-center/",
-    "college": "Borough of Manhattan Community College",
-    "date": "2026-12-16",
-    "time": "02:30 PM - 03:30 PM",
-    "tags": [
-      "Featured",
-      "Speech",
-      "Communications and Theatre Arts",
-      "Student Affairs"
-    ]
-  },
-  {
     "title": "Free HIV/STI Testing for BMCC Students",
     "link": "https://www.bmcc.cuny.edu/event/free-hiv-sti-testing-for-bmcc-students/2026-12-17/",
     "college": "Borough of Manhattan Community College",
@@ -485,19 +516,6 @@
     ]
   },
   {
-    "title": "BCC Admissions Application Workshop",
-    "link": "https://www.bcc.cuny.edu/event/application-workshop-6/",
-    "college": "Bronx Community College",
-    "date": "2026-12-16",
-    "time": "03:00 PM - 04:00 PM",
-    "tags": [
-      "Admissions & Recruitment",
-      "Enrollment Management & Retention",
-      "Feature",
-      "Information Sessions"
-    ]
-  },
-  {
     "title": "Campus Tour",
     "link": "https://www.bcc.cuny.edu/event/campus-tour-7/",
     "college": "Bronx Community College",
@@ -529,6 +547,14 @@
     "college": "Bronx Community College",
     "date": "2027-02-02",
     "time": "12:00 PM - 02:00 PM",
+    "tags": []
+  },
+  {
+    "title": "Curriculum",
+    "link": "https://www.bcc.cuny.edu/event/curriculum-15/",
+    "college": "Bronx Community College",
+    "date": "2027-02-02",
+    "time": "02:00 PM - 04:00 PM",
     "tags": []
   },
   {
@@ -815,6 +841,14 @@
     "college": "Hostos Community College",
     "date": "2026-12-21",
     "time": "12:00PM",
+    "tags": []
+  },
+  {
+    "title": "Complete Your Graduate Application Information Session",
+    "link": "https://www.brooklyn.edu/event/complete-your-graduate-application-information-session-jan-5/",
+    "college": "Brooklyn College",
+    "date": "2027-01-05",
+    "time": "6:00PM",
     "tags": []
   },
   {
