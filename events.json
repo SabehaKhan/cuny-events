@@ -1,16 +1,5 @@
 [
   {
-    "title": "Admissions - Faculty Fireside Chat",
-    "link": "https://www.law.cuny.edu/event/admissions-faculty-fireside-chat/",
-    "college": "CUNY School of Law",
-    "date": "2026-12-15",
-    "time": "06:00 PM - 07:15 PM",
-    "tags": [
-      "Homepage Feature",
-      "Panel Discussion"
-    ]
-  },
-  {
     "title": "CUNY Law Alumni Connection Series",
     "link": "https://www.law.cuny.edu/event/cuny-law-alumni-connection-series-jan27/",
     "college": "CUNY School of Law",
@@ -42,16 +31,6 @@
     "tags": [
       "Alumni",
       "Networking Event"
-    ]
-  },
-  {
-    "title": "Meet the Media: Report for America",
-    "link": "https://www.journalism.cuny.edu/events/meet-the-media-report-for-america/",
-    "college": "Craig Newmark Graduate School of Journalism",
-    "date": "2026-12-15",
-    "time": "01:00 PM - 02:00 PM",
-    "tags": [
-      "Career Services"
     ]
   },
   {
@@ -118,30 +97,6 @@
     "time": "06:00 PM - 06:00 PM",
     "tags": [
       "Future Students"
-    ]
-  },
-  {
-    "title": "Fall 1 2026 Study-a-Thon",
-    "link": "https://cg.guttman.cuny.edu/rsvp?id=377657",
-    "college": "Guttman Community College",
-    "date": "2026-12-14",
-    "time": "01:00 PM - 02:00 AM",
-    "tags": [
-      "ASC",
-      "Academic",
-      "Tutoring"
-    ]
-  },
-  {
-    "title": "Fall 1 2026 Study-a-Thon",
-    "link": "https://cg.guttman.cuny.edu/rsvp?id=377658",
-    "college": "Guttman Community College",
-    "date": "2026-12-15",
-    "time": "02:00 PM - 01:00 AM",
-    "tags": [
-      "ASC",
-      "Academic",
-      "Tutoring"
     ]
   },
   {
@@ -248,73 +203,14 @@
     ]
   },
   {
-    "title": "OOA Event: Winter Market Clothing Swap",
-    "link": "https://www.hunter.cuny.edu/event/ooa-event-winter-market-clothing-swap/",
-    "college": "Hunter College",
-    "date": "2026-12-14",
-    "time": "10:00 AM - 06:00 PM",
-    "tags": [
-      "Student Events"
-    ]
-  },
-  {
-    "title": "Graduate Admissions Information Session",
-    "link": "https://www.hunter.cuny.edu/event/graduate-admissions-information-session-50/",
-    "college": "Hunter College",
-    "date": "2026-12-14",
-    "time": "05:00 PM - 06:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Graduate Admissions Virtual Desk",
-    "link": "https://www.hunter.cuny.edu/event/graduate-admissions-virtual-desk-6/",
-    "college": "Hunter College",
-    "date": "2026-12-15",
-    "time": "11:00 AM - 01:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Dance Classes with Calpulli",
-    "link": "https://www.hunter.cuny.edu/event/dance-classes-with-calpulli/2026-12-15/",
-    "college": "Hunter College",
-    "date": "2026-12-15",
-    "time": "03:30 PM - 05:50 PM",
-    "tags": [
-      "Performing Arts & Film",
-      "Student Events"
-    ]
-  },
-  {
-    "title": "Understanding your Financial Aid & FAFSA Filing 101",
-    "link": "https://www.hunter.cuny.edu/event/understanding-your-financial-aid-fafsa-filing-101-6/",
-    "college": "Hunter College",
-    "date": "2026-12-15",
-    "time": "05:00 PM - 06:00 PM",
-    "tags": [
-      "Conferences & Workshops",
-      "Student Events"
-    ]
-  },
-  {
-    "title": "The Struggle for Public Goods in the Shadow of Fascism: Hope at Dusk",
-    "link": "https://www.hunter.cuny.edu/event/the-struggle-for-public-goods-in-the-shadow-of-fascism-hope-at-dusk/",
-    "college": "Hunter College",
-    "date": "2026-12-15",
-    "time": "06:00 PM - 07:30 PM",
-    "tags": [
-      "Lectures"
-    ]
-  },
-  {
     "title": "Singing with the Dean",
     "link": "https://www.hunter.cuny.edu/event/dancing-singing-with-the-dean-20/",
     "college": "Hunter College",
     "date": "2026-12-16",
     "time": "02:30 PM - 03:30 PM",
     "tags": [
-      "Conferences & Workshops",
-      "Hunter@Home",
-      "Special Events"
+      "Special Events",
+      "Student Events"
     ]
   },
   {
@@ -535,17 +431,6 @@
     ]
   },
   {
-    "title": "NY State Reconnect: Learn About this Free Community College Program",
-    "link": "https://www.bmcc.cuny.edu/event/ny-state-reconnect-learn-about-this-free-community-college-program-8/",
-    "college": "Borough of Manhattan Community College",
-    "date": "2026-12-15",
-    "time": "12:00 PM - 01:00 PM",
-    "tags": [
-      "Admissions",
-      "Featured"
-    ]
-  },
-  {
     "title": "Take a Tour of CUNY BMCC",
     "link": "https://www.bmcc.cuny.edu/event/take-a-tour-of-cuny-bmcc-7/",
     "college": "Borough of Manhattan Community College",
@@ -705,55 +590,12 @@
     ]
   },
   {
-    "title": "YASS! Mondays",
-    "link": "https://events.cuny.edu/cec/yass-mondays-36/",
-    "college": "The City College of New York",
-    "date": "2026-12-14",
-    "time": "12:00 PM - 4:00 PM",
-    "tags": [
-      "LGBTQI+"
-    ]
-  },
-  {
-    "title": "Finals Week Night Mode Hours",
-    "link": "https://events.cuny.edu/cec/finals-week-night-mode-hours/",
-    "college": "The City College of New York",
-    "date": "2026-12-15",
-    "time": "9:00 AM - 12:00 PM",
-    "tags": [
-      "LGBTQI+"
-    ]
-  },
-  {
-    "title": "CUNY DANCE INITIATIVE: Virtual Application Info Session",
-    "link": "https://events.cuny.edu/cec/cuny-dance-initiative-virtual-application-info-session/",
-    "college": "The University",
-    "date": "2026-12-15",
-    "time": "6:00 PM - 7:00 PM",
-    "tags": [
-      "CUNY Dance Initiative"
-    ]
-  },
-  {
-    "title": "End-of-Year Webinar Series: “Before It’s Too Late – Making Decisions Today That Protect Your Family Tomorrow”",
-    "link": "https://events.cuny.edu/cec/end-of-year-webinar-series-before-its-too-late-making-decisions-today-that-protect-your-family-tomorrow/",
-    "college": "Medgar Evers College",
-    "date": "2026-12-15",
-    "time": "6:00 PM - 8:00 PM",
-    "tags": [
-      "DuBois Bunche Center",
-      "Rhonda L. Maco"
-    ]
-  },
-  {
-    "title": "Feirstein Graduate School of Cinema Open House",
-    "link": "https://events.cuny.edu/cec/feirstein-graduate-school-of-cinema-open-house-4/",
-    "college": "Brooklyn College",
-    "date": "2026-12-15",
-    "time": "6:30 PM",
-    "tags": [
-      "Graduate Information Sessions"
-    ]
+    "title": "Governance & Elections",
+    "link": "https://www.bcc.cuny.edu/event/governance-elections-5/",
+    "college": "Bronx Community College",
+    "date": "2027-02-02",
+    "time": "12:00 PM - 02:00 PM",
+    "tags": []
   },
   {
     "title": "Exploring Education Statistics: Where Education Leads, and How to Choose Where You’ll Live and Work After College",
@@ -766,19 +608,39 @@
     ]
   },
   {
-    "title": "Learning Commons Workshops",
-    "link": "https://qc.event.cuny.edu/events/jexWsnPBpj4VSiMUkO1s/Cn7aGNHiTu5OSfZgxFtw31",
-    "college": "Queens College",
-    "date": "2026-12-14",
-    "time": "12:15PM",
+    "title": "CCNY CWE Admissions & CUNY Reconnect Workshop | Online",
+    "link": "https://events.cuny.edu/cec/ccny-cwe-admissions-cuny-reconnect-workshop-online-5/",
+    "college": "The City College of New York",
+    "date": "2026-12-17",
+    "time": "6:00 PM - 6:45 PM",
+    "tags": [
+      "CCNY CWE Admissions & CUNY Reconnect Workshop"
+    ]
+  },
+  {
+    "title": "CFA presents Staten Island Ballet’s “The Nutcracker”",
+    "link": "https://events.cuny.edu/cec/cfa-presents-staten-island-ballets-the-nutcracker/",
+    "college": "College of Staten Island",
+    "date": "2026-12-18",
+    "time": "",
+    "tags": [
+      "Center for the Arts"
+    ]
+  },
+  {
+    "title": "Wellness Kintsugi Workshop: Creatively Mending Life’s Brokenness",
+    "link": "https://events.cuny.edu/cec/wellness-kintsugi-workshop-creatively-mending-lifes-brokenness/",
+    "college": "Asian American / Asian Research Institute",
+    "date": "2026-12-18",
+    "time": "5:30 PM - 7:00 PM",
     "tags": []
   },
   {
-    "title": "Math Dept Review Sessions",
-    "link": "https://qc.event.cuny.edu/events/YQS7FA7iXKZZR0SuInVQ/u43J7l2KV54kJJFaV9e331",
+    "title": "Spanish Harlem Orchestra: Salsa Navidad",
+    "link": "https://events.cuny.edu/cec/spanish-harlem-orchestra-salsa-navidad/",
     "college": "Queens College",
-    "date": "2026-12-14",
-    "time": "12:15PM",
+    "date": "2026-12-18",
+    "time": "8:00 PM - 10:00 PM",
     "tags": []
   },
   {
@@ -803,22 +665,6 @@
     "college": "Queens College",
     "date": "2026-12-20",
     "time": "8:00AM",
-    "tags": []
-  },
-  {
-    "title": "Academic Calendar - Fall Regular Session: Final Examinations",
-    "link": "https://baruch.event.cuny.edu/events/uNmI9lN2uCupMe6NFG3t/LrS7OxTuxDHfp91Bo1R2",
-    "college": "Baruch College",
-    "date": "2026-12-15",
-    "time": "",
-    "tags": []
-  },
-  {
-    "title": "Staff and Faculty Creative Lunch: Make Your Own Notebook",
-    "link": "https://baruch.event.cuny.edu/events/pMAa7jiue58J7ryItWkQ/wjbgKbuiVxXhCaQWXk2w",
-    "college": "Baruch College",
-    "date": "2026-12-15",
-    "time": "12:30PM",
     "tags": []
   },
   {
@@ -878,54 +724,6 @@
     "tags": []
   },
   {
-    "title": "Massage Mondays - Wellness Center",
-    "link": "https://citytech.event.cuny.edu/events/ttNfMSbdzFsXuAOj7nfb/zaQY3KZRKc6Q4QReGh8Q",
-    "college": "New York City College of Technology (City Tech)",
-    "date": "2026-12-14",
-    "time": "11:00AM",
-    "tags": []
-  },
-  {
-    "title": "ASAP/ACE Math Tutoring",
-    "link": "https://citytech.event.cuny.edu/events/g6TQuTZ9CuGsG9EoOTXH/ZZP0GEDSLLb0dFtQCUEK13",
-    "college": "New York City College of Technology (City Tech)",
-    "date": "2026-12-14",
-    "time": "11:30AM",
-    "tags": []
-  },
-  {
-    "title": "Success Coaching",
-    "link": "https://citytech.event.cuny.edu/events/ZZ0z1Qx6nvhk5YKWVw9F/UGpnYNpu5fpyZyo9bkvE8",
-    "college": "New York City College of Technology (City Tech)",
-    "date": "2026-12-14",
-    "time": "1:00PM",
-    "tags": []
-  },
-  {
-    "title": "Final Examinations",
-    "link": "https://citytech.event.cuny.edu/events/Sp62OcCrLykcJvuBGgQv/aCU7c5oCz2LeszJCTfki",
-    "college": "New York City College of Technology (City Tech)",
-    "date": "2026-12-15",
-    "time": "",
-    "tags": []
-  },
-  {
-    "title": "Vibe Coding Presentation",
-    "link": "https://citytech.event.cuny.edu/events/lfj9D2brjzKNcTT2MDzM/SFTuYzuVQZuXJmm5xaRC",
-    "college": "New York City College of Technology (City Tech)",
-    "date": "2026-12-15",
-    "time": "9:00AM",
-    "tags": []
-  },
-  {
-    "title": "Peer Navigator Tabling",
-    "link": "https://citytech.event.cuny.edu/events/K051oBFQ2h3j7Po52UP1/ZaOnggdDWs3iutJ8ykR5",
-    "college": "New York City College of Technology (City Tech)",
-    "date": "2026-12-15",
-    "time": "3:00PM",
-    "tags": []
-  },
-  {
     "title": "Final Examinations",
     "link": "https://citytech.event.cuny.edu/events/Sp62OcCrLykcJvuBGgQv/kImd10lwSMqHjPUCV3fh",
     "college": "New York City College of Technology (City Tech)",
@@ -955,6 +753,14 @@
     "college": "New York City College of Technology (City Tech)",
     "date": "2026-12-16",
     "time": "11:30AM",
+    "tags": []
+  },
+  {
+    "title": "Food Pantry Tabling",
+    "link": "https://citytech.event.cuny.edu/events/FnRNvUu4d6KQrJLwPdgS/X5v8gNfa97cE2qIYKEne",
+    "college": "New York City College of Technology (City Tech)",
+    "date": "2026-12-16",
+    "time": "11:45AM",
     "tags": []
   },
   {
@@ -1022,27 +828,27 @@
     "tags": []
   },
   {
-    "title": "African Club for All Game Day",
-    "link": "https://hostos.event.cuny.edu/events/kUNtyMQU3SfLfbPSeAAf/YpJlTnYLhKH7vVvOOmSQ2",
-    "college": "Hostos Community College",
-    "date": "2026-12-15",
+    "title": "ASAP/ACE Math Tutoring (Thursdays)",
+    "link": "https://citytech.event.cuny.edu/events/MhSanjZMjJ504TKWTNVb/T7fe54rfciX5NdTDgCpD13",
+    "college": "New York City College of Technology (City Tech)",
+    "date": "2026-12-17",
+    "time": "12:00PM",
+    "tags": []
+  },
+  {
+    "title": "Restorative Dentistry Guest Speakers lecture",
+    "link": "https://citytech.event.cuny.edu/events/pibCBPhht7Ekw5qtImdC/hMN9ekWWXI7Kji1iHqus",
+    "college": "New York City College of Technology (City Tech)",
+    "date": "2026-12-17",
+    "time": "12:00PM",
+    "tags": []
+  },
+  {
+    "title": "ESOL Advisement Sessions",
+    "link": "https://citytech.event.cuny.edu/events/ittauWzPstJMPUH7tSsk/LsKhm7cpe6nxgIAvsK05",
+    "college": "New York City College of Technology (City Tech)",
+    "date": "2026-12-17",
     "time": "12:30PM",
-    "tags": []
-  },
-  {
-    "title": "All-College End of Semester/Manos a Las Obras",
-    "link": "https://hostos.event.cuny.edu/events/FmJNh81vjLD9KjIsmhV3/pI0CX7dlZoQ2QhXLYlpb",
-    "college": "Hostos Community College",
-    "date": "2026-12-15",
-    "time": "1:00PM",
-    "tags": []
-  },
-  {
-    "title": "Indie Cade Play Test 2",
-    "link": "https://hostos.event.cuny.edu/events/BpTDRJ45HKKdO8QwPG36/AOoMygFZRE1rt3fDQj1X",
-    "college": "Hostos Community College",
-    "date": "2026-12-15",
-    "time": "3:00PM",
     "tags": []
   },
   {
@@ -1070,11 +876,27 @@
     "tags": []
   },
   {
-    "title": "Lehman College Jazz Ensemble Presents Getz/Gilberto Revisited",
-    "link": "https://www.lehman.edu/events/2026/Lehman-College-Jazz-Ensemble-Presents-GetzGilberto-Revisited-1.php",
-    "college": "Lehman College",
-    "date": "2026-12-14",
-    "time": "4:00 PM- 5:30 PM",
+    "title": "CUFPI Forum – Defining Ultra-Processed Foods: What’s at Stake for Research, Policy, and Public Health?",
+    "link": "https://sph.cuny.edu/event/cufpi-forum-defining-ultra-processed-foods-whats-at-stake-for-research-policy-and-public-health/",
+    "college": "CUNY School of Public Health",
+    "date": "2026-12-21",
+    "time": "12:00PM",
+    "tags": []
+  },
+  {
+    "title": "MPH, MS, and Advanced Certificate programs Information Session",
+    "link": "https://sph.cuny.edu/event/mph-ms-and-advanced-certificate-programs-information-session-2/",
+    "college": "CUNY School of Public Health",
+    "date": "2027-01-14",
+    "time": "6:00PM",
+    "tags": []
+  },
+  {
+    "title": "Dissertation Defense by Ivonne Quiroz",
+    "link": "https://sph.cuny.edu/event/dissertation-defense-by-ivonne-quiroz/",
+    "college": "CUNY School of Public Health",
+    "date": "2027-02-03",
+    "time": "3:00PM",
     "tags": []
   },
   {
@@ -1142,6 +964,14 @@
     "tags": []
   },
   {
+    "title": "Childhood Education MSEd Information Session",
+    "link": "https://www.lehman.edu/events/2027/Childhood-Education-MSEd-Information-Session.php",
+    "college": "Lehman College",
+    "date": "2027-02-22",
+    "time": "6:00 PM- 7:00 PM",
+    "tags": []
+  },
+  {
     "title": "January Academy for the Whole Student",
     "link": "https://macaulay.cuny.edu/calendar-of-events/january-academy-for-the-whole-student-3/",
     "college": "Macaulay Honors College",
@@ -1188,5 +1018,41 @@
     "date": "2027-05-07",
     "time": "6:00PM",
     "tags": []
+  },
+  {
+    "title": "SYNTAX, SEMANTICS, AND THE PHILOSOPHY OF SCIENCE",
+    "link": "https://www.gc.cuny.edu/events/syntax-semantics-and-philosophy-science",
+    "college": "CUNY Graduate Center",
+    "date": "2026-12-16",
+    "time": "2:00 pm — 3:30 pm",
+    "location": "Hybrid (see description for details)",
+    "tags": [
+      "Computer Science",
+      "Computer Science Seminar"
+    ]
+  },
+  {
+    "title": "IN HONOR OF GLENN BURGER’S RETIREMENT",
+    "link": "https://www.gc.cuny.edu/events/honor-glenn-burgers-retirement",
+    "college": "CUNY Graduate Center",
+    "date": "2026-12-16",
+    "time": "4:00 pm — 6:00 pm",
+    "location": "4406: English Student Lounge",
+    "tags": [
+      "English",
+      "Friday Forum"
+    ]
+  },
+  {
+    "title": "AI AND THE FUTURE OF RESEARCH: WHAT MATHEMATICS CAN TEACH US",
+    "link": "https://www.gc.cuny.edu/events/ai-and-future-research-what-mathematics-can-teach-us",
+    "college": "CUNY Graduate Center",
+    "date": "2026-12-18",
+    "time": "12:00 pm — 2:00 pm",
+    "location": "9100: Skylight Room",
+    "tags": [
+      "Provost's Office",
+      "Artificial Intelligence"
+    ]
   }
 ]
