@@ -34,28 +34,69 @@
     ]
   },
   {
-    "title": "Fall 1 2026 Study-a-Thon",
-    "link": "https://cg.guttman.cuny.edu/rsvp?id=377660",
-    "college": "Guttman Community College",
-    "date": "2026-12-17",
-    "time": "02:00 PM - 01:00 AM",
+    "title": "Newmark Film Festival Short Docs 2026",
+    "link": "https://www.journalism.cuny.edu/events/newmark-film-festival-short-docs-2026/",
+    "college": "Craig Newmark Graduate School of Journalism",
+    "date": "2026-12-19",
+    "time": "10:00 AM - 05:00 PM",
+    "tags": []
+  },
+  {
+    "title": "Virtual Information Session",
+    "link": "https://www.journalism.cuny.edu/events/virtual-information-session-3/",
+    "college": "Craig Newmark Graduate School of Journalism",
+    "date": "2027-01-14",
+    "time": "01:00 PM - 01:00 PM",
     "tags": [
-      "ASC",
-      "Academic",
-      "Tutoring"
+      "Future Students"
     ]
   },
   {
-    "title": "Complete Your FAFSA & TAP Financial Aid Applications",
-    "link": "https://cg.guttman.cuny.edu/rsvp?id=377643",
-    "college": "Guttman Community College",
-    "date": "2026-12-17",
-    "time": "06:30 PM - 08:00 PM",
+    "title": "Second Semester Orientation Session",
+    "link": "https://www.journalism.cuny.edu/events/second-semester-orientation-session/",
+    "college": "Craig Newmark Graduate School of Journalism",
+    "date": "2027-01-25",
+    "time": "12:30 PM - 02:00 PM",
     "tags": [
-      "EMSA",
-      "Office Hours",
-      "FASFA & TAP Applications",
-      "Financial Aid"
+      "Current Students"
+    ]
+  },
+  {
+    "title": "Tips for Applying",
+    "link": "https://www.journalism.cuny.edu/events/tips-for-applying-2/",
+    "college": "Craig Newmark Graduate School of Journalism",
+    "date": "2027-01-26",
+    "time": "06:00 PM - 06:00 PM",
+    "tags": [
+      "Future Students"
+    ]
+  },
+  {
+    "title": "Master Class with Senior Fellow Ken Auletta",
+    "link": "https://www.journalism.cuny.edu/events/master-class-with-senior-fellow-ken-auletta/",
+    "college": "Craig Newmark Graduate School of Journalism",
+    "date": "2027-02-09",
+    "time": "11:30 AM - 12:30 PM",
+    "tags": []
+  },
+  {
+    "title": "Tips for Applying",
+    "link": "https://www.journalism.cuny.edu/events/tips-for-applying-3/",
+    "college": "Craig Newmark Graduate School of Journalism",
+    "date": "2027-02-09",
+    "time": "06:00 PM - 06:00 PM",
+    "tags": [
+      "Future Students"
+    ]
+  },
+  {
+    "title": "On-Campus Information Session",
+    "link": "https://www.journalism.cuny.edu/events/on-campus-information-session-3/",
+    "college": "Craig Newmark Graduate School of Journalism",
+    "date": "2027-02-11",
+    "time": "06:00 PM - 06:00 PM",
+    "tags": [
+      "Future Students"
     ]
   },
   {
@@ -122,19 +163,6 @@
       "Conference",
       "Food - Light Refreshments",
       "Student Life"
-    ]
-  },
-  {
-    "title": "Person Place Thing: Live Podcast featuring Marc Shaiman",
-    "link": "https://www.hunter.cuny.edu/event/person-place-thing-live-podcast-featuring-marc-shaiman/",
-    "college": "Hunter College",
-    "date": "2026-12-17",
-    "time": "03:00 PM - 04:15 PM",
-    "tags": [
-      "Conferences & Workshops",
-      "Lectures",
-      "Performing Arts & Film",
-      "Special Events"
     ]
   },
   {
@@ -322,18 +350,6 @@
     ]
   },
   {
-    "title": "Free HIV/STI Testing for BMCC Students",
-    "link": "https://www.bmcc.cuny.edu/event/free-hiv-sti-testing-for-bmcc-students/2026-12-17/",
-    "college": "Borough of Manhattan Community College",
-    "date": "2026-12-17",
-    "time": "12:00 PM - 04:00 PM",
-    "tags": [
-      "Featured",
-      "Health Services",
-      "Student Affairs"
-    ]
-  },
-  {
     "title": "International Students Admissions Session",
     "link": "https://www.bmcc.cuny.edu/event/international-students-admissions-session-10/",
     "college": "Borough of Manhattan Community College",
@@ -418,30 +434,12 @@
     ]
   },
   {
-    "title": "Campus Tour",
-    "link": "https://www.bcc.cuny.edu/event/campus-tour-7/",
+    "title": "Space, Facilities, & Physical Plant",
+    "link": "https://www.bcc.cuny.edu/event/space-facilities-physical-plant-2/",
     "college": "Bronx Community College",
-    "date": "2026-12-17",
-    "time": "03:00 PM - 04:00 PM",
-    "tags": [
-      "Admissions & Recruitment",
-      "Enrollment Management & Retention",
-      "Feature"
-    ]
-  },
-  {
-    "title": "Disability Services Information Session (Virtual)",
-    "link": "https://www.bcc.cuny.edu/event/disability-services-information-session-virtual/",
-    "college": "Bronx Community College",
-    "date": "2026-12-17",
-    "time": "04:00 PM - 05:00 PM",
-    "tags": [
-      "Admissions & Recruitment",
-      "Enrollment Management & Retention",
-      "Feature",
-      "Information Sessions",
-      "Student Success"
-    ]
+    "date": "2027-02-01",
+    "time": "12:00 PM - 02:00 PM",
+    "tags": []
   },
   {
     "title": "Governance & Elections",
@@ -458,26 +456,6 @@
     "date": "2027-02-02",
     "time": "02:00 PM - 04:00 PM",
     "tags": []
-  },
-  {
-    "title": "Exploring Education Statistics: Where Education Leads, and How to Choose Where You’ll Live and Work After College",
-    "link": "https://events.cuny.edu/cec/exploring-education-statistics-where-education-leads-and-how-to-choose-where-youll-live-and-work-after-college/",
-    "college": "Medgar Evers College",
-    "date": "2026-12-17",
-    "time": "5:00 PM - 6:00 PM",
-    "tags": [
-      "DuBois Bunche Center"
-    ]
-  },
-  {
-    "title": "CCNY CWE Admissions & CUNY Reconnect Workshop | Online",
-    "link": "https://events.cuny.edu/cec/ccny-cwe-admissions-cuny-reconnect-workshop-online-5/",
-    "college": "The City College of New York",
-    "date": "2026-12-17",
-    "time": "6:00 PM - 6:45 PM",
-    "tags": [
-      "CCNY CWE Admissions & CUNY Reconnect Workshop"
-    ]
   },
   {
     "title": "CFA presents Staten Island Ballet’s “The Nutcracker”",
@@ -506,12 +484,22 @@
     "tags": []
   },
   {
-    "title": "Learning Commons Workshops",
-    "link": "https://qc.event.cuny.edu/events/jexWsnPBpj4VSiMUkO1s/rZBuMlHxl0Vvc1Qp7dVu",
-    "college": "Queens College",
-    "date": "2026-12-17",
-    "time": "12:30PM",
+    "title": "CPR/AED & First Aid Training for the BMCC Community",
+    "link": "https://www.bmcc.cuny.edu/event/?p=10008043",
+    "college": "Borough of Manhattan Community College",
+    "date": "2027-01-06",
+    "time": "09:00 AM - 05:00 PM",
     "tags": []
+  },
+  {
+    "title": "CCNY CWE Admissions & CUNY Reconnect Workshop | Online",
+    "link": "https://events.cuny.edu/cec/ccny-cwe-admissions-cuny-reconnect-workshop-online-6/",
+    "college": "The City College of New York",
+    "date": "2027-01-07",
+    "time": "6:00 PM - 6:45 PM",
+    "tags": [
+      "CCNY CWE Admissions & CUNY Reconnect Workshop"
+    ]
   },
   {
     "title": "Project TCG NYC",
@@ -527,14 +515,6 @@
     "college": "Queens College",
     "date": "2026-12-20",
     "time": "8:00AM",
-    "tags": []
-  },
-  {
-    "title": "Academic Calendar - Fall Regular Session: Final Examinations",
-    "link": "https://baruch.event.cuny.edu/events/HpXsj2G8h8oRLlrzaJo1/Jq5UNgxTiinfQ6pE2V0r",
-    "college": "Baruch College",
-    "date": "2026-12-17",
-    "time": "",
     "tags": []
   },
   {
@@ -578,62 +558,6 @@
     "tags": []
   },
   {
-    "title": "Final Examinations",
-    "link": "https://citytech.event.cuny.edu/events/Sp62OcCrLykcJvuBGgQv/CWkXFkXKfLNLPORL4vuz",
-    "college": "New York City College of Technology (City Tech)",
-    "date": "2026-12-17",
-    "time": "",
-    "tags": []
-  },
-  {
-    "title": "CAA/Chairs' Colloquium",
-    "link": "https://citytech.event.cuny.edu/events/GeOWEnlj8Ti98m1Zn6ky/BRm2opNuyjcKpByFTOHI",
-    "college": "New York City College of Technology (City Tech)",
-    "date": "2026-12-17",
-    "time": "9:30AM",
-    "tags": []
-  },
-  {
-    "title": "City Tech Fall 2026 Group Tour - (12/17/2026)",
-    "link": "https://citytech.event.cuny.edu/events/g5CEsCo22VDqF4GWqzbk/a8KgVUR5SWMPKtMlT0nz",
-    "college": "New York City College of Technology (City Tech)",
-    "date": "2026-12-17",
-    "time": "11:00AM",
-    "tags": []
-  },
-  {
-    "title": "ASAP/ACE Math Tutoring (Thursdays)",
-    "link": "https://citytech.event.cuny.edu/events/MhSanjZMjJ504TKWTNVb/T7fe54rfciX5NdTDgCpD13",
-    "college": "New York City College of Technology (City Tech)",
-    "date": "2026-12-17",
-    "time": "12:00PM",
-    "tags": []
-  },
-  {
-    "title": "Restorative Dentistry Guest Speakers lecture",
-    "link": "https://citytech.event.cuny.edu/events/pibCBPhht7Ekw5qtImdC/hMN9ekWWXI7Kji1iHqus",
-    "college": "New York City College of Technology (City Tech)",
-    "date": "2026-12-17",
-    "time": "12:00PM",
-    "tags": []
-  },
-  {
-    "title": "ESOL Advisement Sessions",
-    "link": "https://citytech.event.cuny.edu/events/ittauWzPstJMPUH7tSsk/LsKhm7cpe6nxgIAvsK05",
-    "college": "New York City College of Technology (City Tech)",
-    "date": "2026-12-17",
-    "time": "12:30PM",
-    "tags": []
-  },
-  {
-    "title": "Social Science Gathering",
-    "link": "https://citytech.event.cuny.edu/events/Bt23i9vd3mcLxowvCZOx/SlyNOHSoDMTS9J4sAFgT",
-    "college": "New York City College of Technology (City Tech)",
-    "date": "2026-12-17",
-    "time": "12:30PM",
-    "tags": []
-  },
-  {
     "title": "Hostos Student Leadership Academy Friday Ambassador Workshop Series",
     "link": "https://hostos.event.cuny.edu/events/KaiCmuTgfnuq3kqBvxM0/jzwm55ckqk28LoKE5joH",
     "college": "Hostos Community College",
@@ -655,6 +579,14 @@
     "college": "Brooklyn College",
     "date": "2027-01-05",
     "time": "6:00PM",
+    "tags": []
+  },
+  {
+    "title": "Weekend Graduate Admissions Info Session",
+    "link": "https://www.brooklyn.edu/event/weekend-graduate-admissions-info-session-jan-9/",
+    "college": "Brooklyn College",
+    "date": "2027-01-09",
+    "time": "10:00AM",
     "tags": []
   },
   {
@@ -799,94 +731,6 @@
     "college": "Macaulay Honors College",
     "date": "2027-05-07",
     "time": "6:00PM",
-    "tags": []
-  },
-  {
-    "title": "Final Examinations",
-    "link": "https://www.york.cuny.edu/registrar/calendar/fall/final-examinations-11",
-    "college": "York College",
-    "date": "2026-12-17",
-    "time": "5:00 AM - 4:59 AM",
-    "tags": []
-  },
-  {
-    "title": "Final Examinations",
-    "link": "https://www.york.cuny.edu/registrar/calendar/fall/final-examinations-12",
-    "college": "York College",
-    "date": "2026-12-18",
-    "time": "5:00 AM - 4:59 AM",
-    "tags": []
-  },
-  {
-    "title": "BUS ADMIN Info Session (Dec 2026 Fri)",
-    "link": "https://www.york.cuny.edu/business-and-information-systems/list-of-upcoming-events/dec-2026-bus-admin-info-session",
-    "college": "York College",
-    "date": "2026-12-18",
-    "time": "9:00 PM - 11:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Final Examinations",
-    "link": "https://www.york.cuny.edu/registrar/calendar/fall/final-examinations-13",
-    "college": "York College",
-    "date": "2026-12-19",
-    "time": "5:00 AM - 4:59 AM",
-    "tags": []
-  },
-  {
-    "title": "Final Examinations",
-    "link": "https://www.york.cuny.edu/registrar/calendar/fall/final-examinations-14",
-    "college": "York College",
-    "date": "2026-12-20",
-    "time": "5:00 AM - 4:59 AM",
-    "tags": []
-  },
-  {
-    "title": "Final Examinations",
-    "link": "https://www.york.cuny.edu/registrar/calendar/fall/final-examinations-15",
-    "college": "York College",
-    "date": "2026-12-21",
-    "time": "5:00 AM - 4:59 AM",
-    "tags": []
-  },
-  {
-    "title": "End of Fall 2026 term",
-    "link": "https://www.york.cuny.edu/registrar/calendar/fall/end-of-fall-2026-term",
-    "college": "York College",
-    "date": "2026-12-21",
-    "time": "5:00 AM - 4:59 AM",
-    "tags": []
-  },
-  {
-    "title": "BUS ADMIN Info Session (Fa' 26 Mon)",
-    "link": "https://www.york.cuny.edu/business-and-information-systems/list-of-upcoming-events/fall-2026-monday-bus-admin-info-session",
-    "college": "York College",
-    "date": "2026-12-21",
-    "time": "5:00 PM - 7:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Aviation Information Session (Fa' 26 Wed)",
-    "link": "https://www.york.cuny.edu/business-and-information-systems/list-of-upcoming-events/fa-26-wed-aviation-information-session",
-    "college": "York College",
-    "date": "2026-12-30",
-    "time": "5:00 PM - 9:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Fall 2026 Degree Conferral date",
-    "link": "https://www.york.cuny.edu/registrar/calendar/fall/fall-2026-degree-conferral-date",
-    "college": "York College",
-    "date": "2027-01-01",
-    "time": "5:00 AM - 4:59 AM",
-    "tags": []
-  },
-  {
-    "title": "First day of classes",
-    "link": "https://www.york.cuny.edu/registrar/calendar/winter/first-day-of-classes-2",
-    "college": "York College",
-    "date": "2027-01-04",
-    "time": "5:00 AM - 4:59 AM",
     "tags": []
   }
 ]
