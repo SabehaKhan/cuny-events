@@ -318,18 +318,6 @@
   },
   {
     "title": "International Students Admissions Session",
-    "link": "https://www.bmcc.cuny.edu/event/international-students-admissions-session-10/",
-    "college": "Borough of Manhattan Community College",
-    "date": "2026-12-21",
-    "time": "02:00 PM - 03:00 PM",
-    "tags": [
-      "Admissions",
-      "Featured",
-      "International Student Events/Workshops"
-    ]
-  },
-  {
-    "title": "International Students Admissions Session",
     "link": "https://www.bmcc.cuny.edu/event/international-students-admissions-session-11/",
     "college": "Borough of Manhattan Community College",
     "date": "2026-12-28",
@@ -476,6 +464,16 @@
     "college": "College of Staten Island",
     "date": "2027-01-12",
     "time": "12:30 PM - 1:30 PM",
+    "tags": [
+      "Professional Development"
+    ]
+  },
+  {
+    "title": "Understanding Our College’s Finances: Financial Transparency, Accountability, and Sustainability",
+    "link": "https://events.cuny.edu/cec/understanding-our-colleges-finances-financial-transparency-accountability-and-sustainability/",
+    "college": "College of Staten Island",
+    "date": "2027-01-12",
+    "time": "1:45 PM - 2:45 PM",
     "tags": [
       "Professional Development"
     ]
@@ -641,6 +639,14 @@
     "tags": []
   },
   {
+    "title": "MPH in Community Health Info Session",
+    "link": "https://sph.cuny.edu/event/mph-in-community-health-info-session/",
+    "college": "CUNY School of Public Health",
+    "date": "2027-02-02",
+    "time": "6:00PM",
+    "tags": []
+  },
+  {
     "title": "Dissertation Defense by Ivonne Quiroz",
     "link": "https://sph.cuny.edu/event/dissertation-defense-by-ivonne-quiroz/",
     "college": "CUNY School of Public Health",
@@ -649,75 +655,67 @@
     "tags": []
   },
   {
-    "title": "Social Work, MSW Information Session",
-    "link": "https://www.lehman.edu/events/2027/Social-Work-MSW-Information-Session.php",
-    "college": "Lehman College",
-    "date": "2027-01-12",
-    "time": "6:00 PM- 7:30 PM",
+    "title": "MPH in Health Policy and Management (HPAM) Info session",
+    "link": "https://sph.cuny.edu/event/mph-in-health-policy-and-management-hpam-info-session/",
+    "college": "CUNY School of Public Health",
+    "date": "2027-02-04",
+    "time": "6:00PM",
     "tags": []
   },
   {
-    "title": "Ed.D. Organizational Leadership, Development and Change Information Session",
-    "link": "https://www.lehman.edu/events/2027/EdD-Organizational-Leadership-Development-and-Change-Information-Session-1.php",
-    "college": "Lehman College",
-    "date": "2027-01-19",
-    "time": "7:00 PM- 8:00 PM",
+    "title": "MPH and MS in Environmental and Occupational Health Sciences Info Session",
+    "link": "https://sph.cuny.edu/event/mph-and-ms-in-environmental-and-occupational-health-sciences-info-session/",
+    "college": "CUNY School of Public Health",
+    "date": "2027-02-08",
+    "time": "6:00PM",
     "tags": []
   },
   {
-    "title": "Counselor Ed. Clinical Mental Health M.S. Information Session",
-    "link": "https://www.lehman.edu/events/2027/Counselor-Ed-Clinical-Mental-Health-MS-Information-Session-.php",
-    "college": "Lehman College",
-    "date": "2027-02-02",
-    "time": "6:00 PM- 8:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Counselor Ed. School Counseling M.S.Ed. Information Session",
-    "link": "https://www.lehman.edu/events/2027/Counselor-Ed-School-Counseling-MSEd-Information-Session-.php",
-    "college": "Lehman College",
-    "date": "2027-02-02",
-    "time": "6:00 PM- 8:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Organizational Leadership M.S. Information Session",
-    "link": "https://www.lehman.edu/events/2027/Organizational-Leadership-MS-Information-Session.php",
-    "college": "Lehman College",
+    "title": "MS in Population Health Informatics Info Session",
+    "link": "https://sph.cuny.edu/event/ms-in-population-health-informatics-info-session/",
+    "college": "CUNY School of Public Health",
     "date": "2027-02-09",
-    "time": "6:00 PM- 7:00 PM",
+    "time": "6:00PM",
     "tags": []
   },
   {
-    "title": "Nursing - Graduate Information Session (MS, Adv. Cert., DNP)",
-    "link": "https://www.lehman.edu/events/2027/Nursing---Graduate-Information-Session-MS-Adv-Cert-DNP-2.php",
-    "college": "Lehman College",
+    "title": "MPH in Public Health Nutrition Info Session",
+    "link": "https://sph.cuny.edu/event/mph-in-public-health-nutrition-info-session/",
+    "college": "CUNY School of Public Health",
     "date": "2027-02-10",
-    "time": "6:00 PM- 7:00 PM",
+    "time": "6:00PM",
     "tags": []
   },
   {
-    "title": "Science Education M.S.Ed., Adv. Cert. Information Session",
-    "link": "https://www.lehman.edu/events/2027/Science-Education-MSEd-Adv-Cert-Information-Session-.php",
-    "college": "Lehman College",
+    "title": "MPH in Epidemiology and Biostatistics Info Session",
+    "link": "https://sph.cuny.edu/event/mph-in-epidemiology-and-biostatistics-info-session/",
+    "college": "CUNY School of Public Health",
+    "date": "2027-02-11",
+    "time": "6:00PM",
+    "tags": []
+  },
+  {
+    "title": "MPH in Sexual and Reproductive Justice and Health Info Session",
+    "link": "https://sph.cuny.edu/event/mph-in-sexual-and-reproductive-justice-and-health-info-session/",
+    "college": "CUNY School of Public Health",
+    "date": "2027-02-16",
+    "time": "6:00PM",
+    "tags": []
+  },
+  {
+    "title": "MS in Public Health Data Science Info Session",
+    "link": "https://sph.cuny.edu/event/ms-in-public-health-data-science-info-session/",
+    "college": "CUNY School of Public Health",
     "date": "2027-02-17",
-    "time": "6:00 PM- 7:00 PM",
+    "time": "6:00PM",
     "tags": []
   },
   {
-    "title": "Childhood Education MSEd Information Session",
-    "link": "https://www.lehman.edu/events/2027/Childhood-Education-MSEd-Information-Session.php",
-    "college": "Lehman College",
-    "date": "2027-02-22",
-    "time": "6:00 PM- 7:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Business M.S. Information Session",
-    "link": "https://www.lehman.edu/events/2027/Business-MS-Information-Session-.php",
-    "college": "Lehman College",
-    "date": "2027-02-24",
-    "time": "5:30 PM- 6:30 PM",
+    "title": "Spring 2027 Graduate Admissions Open House (In-Person)",
+    "link": "https://sph.cuny.edu/event/spring-2027-graduate-admissions-open-house-in-person/",
+    "college": "CUNY School of Public Health",
+    "date": "2027-02-18",
+    "time": "6:00PM",
     "tags": []
   },
   {
@@ -774,62 +772,6 @@
     "college": "Macaulay Honors College",
     "date": "2027-05-07",
     "time": "6:00PM",
-    "tags": []
-  },
-  {
-    "title": "Final Examinations",
-    "link": "https://www.york.cuny.edu/registrar/calendar/fall/final-examinations-15",
-    "college": "York College",
-    "date": "2026-12-21",
-    "time": "5:00 AM - 4:59 AM",
-    "tags": []
-  },
-  {
-    "title": "End of Fall 2026 term",
-    "link": "https://www.york.cuny.edu/registrar/calendar/fall/end-of-fall-2026-term",
-    "college": "York College",
-    "date": "2026-12-21",
-    "time": "5:00 AM - 4:59 AM",
-    "tags": []
-  },
-  {
-    "title": "BUS ADMIN Info Session (Fa' 26 Mon)",
-    "link": "https://www.york.cuny.edu/business-and-information-systems/list-of-upcoming-events/fall-2026-monday-bus-admin-info-session",
-    "college": "York College",
-    "date": "2026-12-21",
-    "time": "5:00 PM - 7:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Aviation Information Session (Fa' 26 Wed)",
-    "link": "https://www.york.cuny.edu/business-and-information-systems/list-of-upcoming-events/fa-26-wed-aviation-information-session",
-    "college": "York College",
-    "date": "2026-12-30",
-    "time": "5:00 PM - 9:00 PM",
-    "tags": []
-  },
-  {
-    "title": "Fall 2026 Degree Conferral date",
-    "link": "https://www.york.cuny.edu/registrar/calendar/fall/fall-2026-degree-conferral-date",
-    "college": "York College",
-    "date": "2027-01-01",
-    "time": "5:00 AM - 4:59 AM",
-    "tags": []
-  },
-  {
-    "title": "First day of classes",
-    "link": "https://www.york.cuny.edu/registrar/calendar/winter/first-day-of-classes-2",
-    "college": "York College",
-    "date": "2027-01-04",
-    "time": "5:00 AM - 4:59 AM",
-    "tags": []
-  },
-  {
-    "title": "BUS ADMIN Info Session (Sp' 27 Mon)",
-    "link": "https://www.york.cuny.edu/business-and-information-systems/list-of-upcoming-events/sp-2027-monday-bus-admin-info-session",
-    "college": "York College",
-    "date": "2027-01-04",
-    "time": "6:00 PM - 8:00 PM",
     "tags": []
   }
 ]
