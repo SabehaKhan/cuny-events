@@ -34,64 +34,6 @@
     ]
   },
   {
-    "title": "Virtual Information Session",
-    "link": "https://www.journalism.cuny.edu/events/virtual-information-session-3/",
-    "college": "Craig Newmark Graduate School of Journalism",
-    "date": "2027-01-14",
-    "time": "01:00 PM - 01:00 PM",
-    "tags": [
-      "Future Students"
-    ]
-  },
-  {
-    "title": "Second Semester Orientation Session",
-    "link": "https://www.journalism.cuny.edu/events/second-semester-orientation-session/",
-    "college": "Craig Newmark Graduate School of Journalism",
-    "date": "2027-01-25",
-    "time": "12:30 PM - 02:00 PM",
-    "tags": [
-      "Current Students"
-    ]
-  },
-  {
-    "title": "Tips for Applying",
-    "link": "https://www.journalism.cuny.edu/events/tips-for-applying-2/",
-    "college": "Craig Newmark Graduate School of Journalism",
-    "date": "2027-01-26",
-    "time": "06:00 PM - 06:00 PM",
-    "tags": [
-      "Future Students"
-    ]
-  },
-  {
-    "title": "Master Class with Senior Fellow Ken Auletta",
-    "link": "https://www.journalism.cuny.edu/events/master-class-with-senior-fellow-ken-auletta/",
-    "college": "Craig Newmark Graduate School of Journalism",
-    "date": "2027-02-09",
-    "time": "11:30 AM - 12:30 PM",
-    "tags": []
-  },
-  {
-    "title": "Tips for Applying",
-    "link": "https://www.journalism.cuny.edu/events/tips-for-applying-3/",
-    "college": "Craig Newmark Graduate School of Journalism",
-    "date": "2027-02-09",
-    "time": "06:00 PM - 06:00 PM",
-    "tags": [
-      "Future Students"
-    ]
-  },
-  {
-    "title": "On-Campus Information Session",
-    "link": "https://www.journalism.cuny.edu/events/on-campus-information-session-3/",
-    "college": "Craig Newmark Graduate School of Journalism",
-    "date": "2027-02-11",
-    "time": "06:00 PM - 06:00 PM",
-    "tags": [
-      "Future Students"
-    ]
-  },
-  {
     "title": "Children of Blood and Bone: Private Screening",
     "link": "https://cg.guttman.cuny.edu/rsvp?id=377671",
     "college": "Guttman Community College",
@@ -144,11 +86,41 @@
     ]
   },
   {
+    "title": "RN-to-BS Nursing Program Information Session",
+    "link": "https://www.hunter.cuny.edu/event/rn-to-bs-nursing-program-information-session-16/",
+    "college": "Hunter College",
+    "date": "2027-01-08",
+    "time": "12:00 PM - 01:30 PM",
+    "tags": [
+      "Open Houses"
+    ]
+  },
+  {
+    "title": "Bachelor of Science in Nursing Generic Program Information Session",
+    "link": "https://www.hunter.cuny.edu/event/bachelor-of-science-in-nursing-generic-program-information-session-17/",
+    "college": "Hunter College",
+    "date": "2027-01-15",
+    "time": "12:00 PM - 01:30 PM",
+    "tags": [
+      "Open Houses"
+    ]
+  },
+  {
     "title": "Graduate Nursing Information Session",
     "link": "https://www.hunter.cuny.edu/event/graduate-nursing-information-session-8/",
     "college": "Hunter College",
     "date": "2027-01-19",
     "time": "04:00 PM - 06:00 PM",
+    "tags": [
+      "Open Houses"
+    ]
+  },
+  {
+    "title": "Accelerated-Second Degree (BS) Nursing Program Information Session",
+    "link": "https://www.hunter.cuny.edu/event/accelerated-second-degree-bs-nursing-program-information-session-17/",
+    "college": "Hunter College",
+    "date": "2027-01-22",
+    "time": "12:00 PM - 01:30 PM",
     "tags": [
       "Open Houses"
     ]
@@ -218,6 +190,16 @@
     ]
   },
   {
+    "title": "Distinguished Writers Series - Zaina Arafat",
+    "link": "https://www.hunter.cuny.edu/event/distinguished-writers-series-zaina-arafat/",
+    "college": "Hunter College",
+    "date": "2027-02-09",
+    "time": "07:30 PM - 07:30 PM",
+    "tags": [
+      "Lectures"
+    ]
+  },
+  {
     "title": "Internships, Research, and Graduating with Honors in Human Biology Workshop",
     "link": "https://www.hunter.cuny.edu/event/internships-research-and-graduating-with-honors-in-human-biology-workshop/",
     "college": "Hunter College",
@@ -238,6 +220,26 @@
     ]
   },
   {
+    "title": "AI and Political Freedom: The Risk to Democracy and How to Respond",
+    "link": "https://www.hunter.cuny.edu/event/ai-and-political-freedom-the-risk-to-democracy-and-how-to-respond/",
+    "college": "Hunter College",
+    "date": "2027-02-16",
+    "time": "06:00 PM - 06:00 PM",
+    "tags": [
+      "Lectures"
+    ]
+  },
+  {
+    "title": "The People's House: The Power and Presence of African Americans in the White Hosue",
+    "link": "https://www.hunter.cuny.edu/event/the-peoples-house-the-power-and-presence-of-african-americans-in-the-white-hosue/",
+    "college": "Hunter College",
+    "date": "2027-02-23",
+    "time": "06:00 PM - 06:00 PM",
+    "tags": [
+      "Lectures"
+    ]
+  },
+  {
     "title": "American Voices: The Harry Belafonte Centennial Celebration",
     "link": "https://www.hunter.cuny.edu/event/american-voices-the-harry-belafonte-centennial-celebration/",
     "college": "Hunter College",
@@ -255,6 +257,16 @@
     "time": "07:00 PM - 08:00 PM",
     "tags": [
       "Open Houses"
+    ]
+  },
+  {
+    "title": "Need Blind:  A Memoir of Class and Climbing in America  by author  Xochitl Gonzalez",
+    "link": "https://www.hunter.cuny.edu/event/need-blind-a-memoir-of-class-and-climbing-in-america-by-author-xochitl-gonzalez/",
+    "college": "Hunter College",
+    "date": "2027-03-08",
+    "time": "06:00 PM - 06:00 PM",
+    "tags": [
+      "Lectures"
     ]
   },
   {
@@ -312,66 +324,6 @@
     "link": "https://www.hunter.cuny.edu/event/ms-ipnd-graduate-nutrition-program-information-sessions-8/2027-06-08/",
     "college": "Hunter College",
     "date": "2027-06-08",
-    "time": "12:00 PM - 01:00 PM",
-    "tags": [
-      "Open Houses"
-    ]
-  },
-  {
-    "title": "MS-IPND Graduate Nutrition Program Information Sessions",
-    "link": "https://www.hunter.cuny.edu/event/ms-ipnd-graduate-nutrition-program-information-sessions-8/2027-07-07/",
-    "college": "Hunter College",
-    "date": "2027-07-07",
-    "time": "06:00 PM - 07:00 PM",
-    "tags": [
-      "Open Houses"
-    ]
-  },
-  {
-    "title": "MS-IPND Graduate Nutrition Program Information Sessions",
-    "link": "https://www.hunter.cuny.edu/event/ms-ipnd-graduate-nutrition-program-information-sessions-8/2027-08-12/",
-    "college": "Hunter College",
-    "date": "2027-08-12",
-    "time": "12:00 PM - 01:00 PM",
-    "tags": [
-      "Open Houses"
-    ]
-  },
-  {
-    "title": "MS-IPND Graduate Nutrition Program Information Sessions",
-    "link": "https://www.hunter.cuny.edu/event/ms-ipnd-graduate-nutrition-program-information-sessions-8-2/",
-    "college": "Hunter College",
-    "date": "2027-09-14",
-    "time": "06:00 PM - 07:00 PM",
-    "tags": [
-      "Open Houses"
-    ]
-  },
-  {
-    "title": "MS-IPND Graduate Nutrition Program Information Sessions",
-    "link": "https://www.hunter.cuny.edu/event/ms-ipnd-graduate-nutrition-program-information-sessions-8-2-2/2027-10-13/",
-    "college": "Hunter College",
-    "date": "2027-10-13",
-    "time": "12:00 PM - 01:00 PM",
-    "tags": [
-      "Open Houses"
-    ]
-  },
-  {
-    "title": "MS-IPND Graduate Nutrition Program Information Sessions",
-    "link": "https://www.hunter.cuny.edu/event/ms-ipnd-graduate-nutrition-program-information-sessions-8-2-2/2027-11-04/",
-    "college": "Hunter College",
-    "date": "2027-11-04",
-    "time": "06:00 PM - 07:00 PM",
-    "tags": [
-      "Open Houses"
-    ]
-  },
-  {
-    "title": "MS-IPND Graduate Nutrition Program Information Sessions",
-    "link": "https://www.hunter.cuny.edu/event/ms-ipnd-graduate-nutrition-program-information-sessions-8-2-2/2027-12-03/",
-    "college": "Hunter College",
-    "date": "2027-12-03",
     "time": "12:00 PM - 01:00 PM",
     "tags": [
       "Open Houses"
