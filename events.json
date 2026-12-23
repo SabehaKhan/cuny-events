@@ -34,78 +34,6 @@
     ]
   },
   {
-    "title": "Virtual Information Session",
-    "link": "https://www.journalism.cuny.edu/events/virtual-information-session-3/",
-    "college": "Craig Newmark Graduate School of Journalism",
-    "date": "2027-01-14",
-    "time": "01:00 PM - 01:00 PM",
-    "tags": [
-      "Future Students"
-    ]
-  },
-  {
-    "title": "Second Semester Orientation Session",
-    "link": "https://www.journalism.cuny.edu/events/second-semester-orientation-session/",
-    "college": "Craig Newmark Graduate School of Journalism",
-    "date": "2027-01-25",
-    "time": "12:30 PM - 02:00 PM",
-    "tags": [
-      "Current Students"
-    ]
-  },
-  {
-    "title": "Tips for Applying",
-    "link": "https://www.journalism.cuny.edu/events/tips-for-applying-2/",
-    "college": "Craig Newmark Graduate School of Journalism",
-    "date": "2027-01-26",
-    "time": "06:00 PM - 06:00 PM",
-    "tags": [
-      "Future Students"
-    ]
-  },
-  {
-    "title": "Master Class with Senior Fellow Ken Auletta",
-    "link": "https://www.journalism.cuny.edu/events/master-class-with-senior-fellow-ken-auletta/",
-    "college": "Craig Newmark Graduate School of Journalism",
-    "date": "2027-02-09",
-    "time": "11:30 AM - 12:30 PM",
-    "tags": []
-  },
-  {
-    "title": "Tips for Applying",
-    "link": "https://www.journalism.cuny.edu/events/tips-for-applying-3/",
-    "college": "Craig Newmark Graduate School of Journalism",
-    "date": "2027-02-09",
-    "time": "06:00 PM - 06:00 PM",
-    "tags": [
-      "Future Students"
-    ]
-  },
-  {
-    "title": "On-Campus Information Session",
-    "link": "https://www.journalism.cuny.edu/events/on-campus-information-session-3/",
-    "college": "Craig Newmark Graduate School of Journalism",
-    "date": "2027-02-11",
-    "time": "06:00 PM - 06:00 PM",
-    "tags": [
-      "Future Students"
-    ]
-  },
-  {
-    "title": "Children of Blood and Bone: Private Screening",
-    "link": "https://cg.guttman.cuny.edu/rsvp?id=377671",
-    "college": "Guttman Community College",
-    "date": "2027-01-20",
-    "time": "09:30 PM - 01:00 AM",
-    "tags": [
-      "OSL",
-      "Social - Off-Campus",
-      "Off-Campus",
-      "Student Life",
-      "Trip - Day"
-    ]
-  },
-  {
     "title": "Ice Skating - Location TBD",
     "link": "https://cg.guttman.cuny.edu/rsvp?id=377638",
     "college": "Guttman Community College",
@@ -435,6 +363,17 @@
     ]
   },
   {
+    "title": "NY State Reconnect: Learn About this Free Community College Program",
+    "link": "https://www.bmcc.cuny.edu/event/ny-state-reconnect-learn-about-this-free-community-college-program-9/",
+    "college": "Borough of Manhattan Community College",
+    "date": "2027-02-02",
+    "time": "03:00 PM - 04:00 PM",
+    "tags": [
+      "Admissions",
+      "Featured"
+    ]
+  },
+  {
     "title": "The Parent Circle: For students, faculty and staff who are parents",
     "link": "https://www.bmcc.cuny.edu/event/the-parent-circle-meet-with-other-students-faculty-and-staff-who-are-parents/2027-02-17/",
     "college": "Borough of Manhattan Community College",
@@ -447,6 +386,20 @@
       "Evening-Weekend",
       "Featured",
       "Student Affairs"
+    ]
+  },
+  {
+    "title": "BMCC’s Tribeca Performing Arts Center Presents: Missoula Children's Theatre Robin Hood",
+    "link": "https://www.bmcc.cuny.edu/event/bmccs-tribeca-performing-arts-center-presents-missoula-childrens-theatre-robin-hood/2027-02-20/1/",
+    "college": "Borough of Manhattan Community College",
+    "date": "2027-02-20",
+    "time": "12:00 PM - 01:00 PM",
+    "tags": [
+      "Featured",
+      "Speech",
+      "Communications and Theatre Arts",
+      "Student Affairs",
+      "Tribeca Performing Arts Center"
     ]
   },
   {
@@ -538,22 +491,6 @@
     "tags": [
       "Professional Development"
     ]
-  },
-  {
-    "title": "Winter Wonderland Concert",
-    "link": "https://citytech.event.cuny.edu/events/P5wsb4W8BBU7BJI72JZY/QjgbsBIyDXYXk3INhPzB",
-    "college": "New York City College of Technology (City Tech)",
-    "date": "2026-12-22",
-    "time": "9:30AM",
-    "tags": []
-  },
-  {
-    "title": "City Tech Fall 2026 Group Tour - (12/22/2026)",
-    "link": "https://citytech.event.cuny.edu/events/nDIIA2h3mXu5Pks8JbnZ/dcBZi3oiRO56RBd0VK3d",
-    "college": "New York City College of Technology (City Tech)",
-    "date": "2026-12-22",
-    "time": "11:00AM",
-    "tags": []
   },
   {
     "title": "Teach an Online Course - HSCI 2301-OL60 (58028)",
