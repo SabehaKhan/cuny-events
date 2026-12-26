@@ -34,6 +34,64 @@
     ]
   },
   {
+    "title": "Virtual Information Session",
+    "link": "https://www.journalism.cuny.edu/events/virtual-information-session-3/",
+    "college": "Craig Newmark Graduate School of Journalism",
+    "date": "2027-01-14",
+    "time": "01:00 PM - 01:00 PM",
+    "tags": [
+      "Future Students"
+    ]
+  },
+  {
+    "title": "Second Semester Orientation Session",
+    "link": "https://www.journalism.cuny.edu/events/second-semester-orientation-session/",
+    "college": "Craig Newmark Graduate School of Journalism",
+    "date": "2027-01-25",
+    "time": "12:30 PM - 02:00 PM",
+    "tags": [
+      "Current Students"
+    ]
+  },
+  {
+    "title": "Tips for Applying",
+    "link": "https://www.journalism.cuny.edu/events/tips-for-applying-2/",
+    "college": "Craig Newmark Graduate School of Journalism",
+    "date": "2027-01-26",
+    "time": "06:00 PM - 06:00 PM",
+    "tags": [
+      "Future Students"
+    ]
+  },
+  {
+    "title": "Master Class with Senior Fellow Ken Auletta",
+    "link": "https://www.journalism.cuny.edu/events/master-class-with-senior-fellow-ken-auletta/",
+    "college": "Craig Newmark Graduate School of Journalism",
+    "date": "2027-02-09",
+    "time": "11:30 AM - 12:30 PM",
+    "tags": []
+  },
+  {
+    "title": "Tips for Applying",
+    "link": "https://www.journalism.cuny.edu/events/tips-for-applying-3/",
+    "college": "Craig Newmark Graduate School of Journalism",
+    "date": "2027-02-09",
+    "time": "06:00 PM - 06:00 PM",
+    "tags": [
+      "Future Students"
+    ]
+  },
+  {
+    "title": "On-Campus Information Session",
+    "link": "https://www.journalism.cuny.edu/events/on-campus-information-session-3/",
+    "college": "Craig Newmark Graduate School of Journalism",
+    "date": "2027-02-11",
+    "time": "06:00 PM - 06:00 PM",
+    "tags": [
+      "Future Students"
+    ]
+  },
+  {
     "title": "CUNY Career Launch Information Session (Virtual)",
     "link": "https://www.kbcc.cuny.edu/calendar.html#event-details/a716f78a-1c80-49fc-82b2-a96e6e423464",
     "college": "Kingsborough Community College",
@@ -899,6 +957,62 @@
     "college": "Macaulay Honors College",
     "date": "2027-05-07",
     "time": "6:00PM",
+    "tags": []
+  },
+  {
+    "title": "BUS ADMIN Info Session (Fa' 26 Mon)",
+    "link": "https://www.york.cuny.edu/business-and-information-systems/list-of-upcoming-events/fall-2026-monday-bus-admin-info-session",
+    "college": "York College",
+    "date": "2026-12-28",
+    "time": "5:00 PM - 7:00 PM",
+    "tags": []
+  },
+  {
+    "title": "Aviation Information Session (Fa' 26 Wed)",
+    "link": "https://www.york.cuny.edu/business-and-information-systems/list-of-upcoming-events/fa-26-wed-aviation-information-session",
+    "college": "York College",
+    "date": "2026-12-30",
+    "time": "5:00 PM - 9:00 PM",
+    "tags": []
+  },
+  {
+    "title": "Fall 2026 Degree Conferral date",
+    "link": "https://www.york.cuny.edu/registrar/calendar/fall/fall-2026-degree-conferral-date",
+    "college": "York College",
+    "date": "2027-01-01",
+    "time": "5:00 AM - 4:59 AM",
+    "tags": []
+  },
+  {
+    "title": "First day of classes",
+    "link": "https://www.york.cuny.edu/registrar/calendar/winter/first-day-of-classes-2",
+    "college": "York College",
+    "date": "2027-01-04",
+    "time": "5:00 AM - 4:59 AM",
+    "tags": []
+  },
+  {
+    "title": "BUS ADMIN Info Session (Sp' 27 Mon)",
+    "link": "https://www.york.cuny.edu/business-and-information-systems/list-of-upcoming-events/sp-2027-monday-bus-admin-info-session",
+    "college": "York College",
+    "date": "2027-01-04",
+    "time": "6:00 PM - 8:00 PM",
+    "tags": []
+  },
+  {
+    "title": "Men's and Women’s Swimming vs. Brooklyn College",
+    "link": "https://www.york.cuny.edu/events/2026/mw-swimming-vs-brooklyn-01042027",
+    "college": "York College",
+    "date": "2027-01-04",
+    "time": "11:00 PM - 1:00 AM",
+    "tags": []
+  },
+  {
+    "title": "Verification of Enrollment rosters available to faculty",
+    "link": "https://www.york.cuny.edu/registrar/calendar/winter/verification-of-enrollment-rosters-available-to-faculty-1",
+    "college": "York College",
+    "date": "2027-01-05",
+    "time": "5:00 AM - 4:59 AM",
     "tags": []
   }
 ]
